@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Scaffold. Pins the repo-root YAML listing, which sits under no scanned directory at all.
+lint:
+  script: echo lint

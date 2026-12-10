@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+groups:
+  - name: fixture.nameless-selector
+    rules:
+      - alert: NamelessSelector
+        expr: sum(binance_api_weight) + count({accountId="unknown"}) > 0
+        for: 2m

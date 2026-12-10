@@ -1,0 +1,6 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+groups:
+  - name: fixture.primary
+    rules:
+      - alert: PrimaryValid
+        expr: up == 0

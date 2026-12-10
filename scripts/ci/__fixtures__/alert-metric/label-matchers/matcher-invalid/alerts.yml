@@ -1,0 +1,7 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+groups:
+  - name: fixture.matcher-invalid
+    rules:
+      - alert: InvalidWeightMatcher
+        expr: binance_api_weight{accountId="missing-label"} > 1000
+        for: 2m

@@ -1,0 +1,29 @@
+{
+  "name": "@app/observability",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./otel": "./src/otel.ts"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "~1.10.0",
+    "@opentelemetry/auto-instrumentations-node": "~0.83.1",
+    "@opentelemetry/context-async-hooks": "~3.1.1",
+    "@opentelemetry/core": "~3.1.1",
+    "@opentelemetry/exporter-trace-otlp-http": "~0.301.2",
+    "@opentelemetry/resources": "~3.1.1",
+    "@opentelemetry/sdk-node": "~0.301.2",
+    "@opentelemetry/sdk-trace": "~3.1.1",
+    "@opentelemetry/semantic-conventions": "~1.45.0",
+    "opentelemetry-instrumentation-bullmq": "~0.7.15",
+    "prom-client": "~15.1.3"
+  }
+}

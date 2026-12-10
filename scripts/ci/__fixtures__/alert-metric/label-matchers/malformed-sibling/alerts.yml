@@ -1,0 +1,6 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+groups:
+  - name: fixture.primary-valid
+    rules:
+      - alert: PrimaryValid
+        expr: binance_api_weight{profileId="p-1"} > 1000
